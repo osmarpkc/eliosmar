@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             // Cria o elemento de iframe
             const iframe = document.createElement('iframe');
-            iframe.src = 'https://www.youtube.com/embed/sTX0UEplF54?si=2UcMNRfMjTRMMWSH';
+            iframe.src = 'https://www.youtube.com/embed/8bH2EUJ2YXo?si=UT9f5KzCxRIxAqCm';
             iframe.style.width = '80%';
             iframe.style.height = '80%';
             iframe.style.border = 'none';
